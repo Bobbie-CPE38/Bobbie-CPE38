@@ -8,17 +8,6 @@ I'm a **Computer Engineering student at KMUTT**.
 
 I enjoy understanding how things work and building systems from the ground up. Right now, I'm experimenting with different areas of computer engineering to figure out what I want to pursue professionally.
 
-## 🧭 Currently Exploring
-> Building small projects to figure out what I actually enjoy
-
-| #  | Experiment       | Area                 | Status         |
-| -- | ---------------- | -------------------- | -------------- |
-| 01 | Backend Design   | Software Engineering | 🔬 In progress |
-| 02 | Data Pipeline    | Data Engineering     | 🔬 Planned     |
-| 03 | Infrastructure   | DevOps / Cloud       | 🔬 Planned     |
-
-More details will appear here as I complete each experiment.
-
 ## 🧰 Toolbox
 
 <p align="center">
@@ -34,6 +23,16 @@ More details will appear here as I complete each experiment.
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
 </p>
+
+## 🧭 Currently Exploring
+
+| #  | Experiment       | Area                 | Status         |
+| -- | ---------------- | -------------------- | -------------- |
+| 01 | Backend Design   | Software Engineering | 🔬 In progress |
+| 02 | Data Pipeline    | Data Engineering     | 🔬 Planned     |
+| 03 | Infrastructure   | DevOps / Cloud       | 🔬 Planned     |
+
+More details will appear here as I complete each experiment.
 
 ## 📫 Contact
 
